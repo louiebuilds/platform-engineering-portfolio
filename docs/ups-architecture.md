@@ -80,6 +80,10 @@ Authentication → Role-Based Access Control → Server-Side Authorization → R
 
 ## Security Architecture
 
+![Security Architecture - Defense in Depth](../images/security-architecture.png)
+
+*Conceptual defense-in-depth architecture illustrating authentication, authorization, database security, and automated security verification. These controls represent design objectives and do not imply formal compliance certification.*
+
 Security is incorporated into the application architecture rather than treated as a separate feature.
 
 ### Security Principles
