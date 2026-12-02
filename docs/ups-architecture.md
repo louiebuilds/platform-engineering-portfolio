@@ -20,6 +20,8 @@ The objective is to reduce repetitive development while establishing consistent 
 
 ## High-Level Architecture
 
+![Universal Platform Starter Architecture](../images/UPS%20Arcj.png)
+
 The Universal Platform Starter architecture separates application services, authentication, authorization, database management, and cloud deployment into distinct layers.
 
 | Architecture Layer | Technology | Responsibility |
