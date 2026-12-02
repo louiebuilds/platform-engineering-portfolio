@@ -119,6 +119,10 @@ UPS incorporates operational practices developed through enterprise production s
 
 ## Software Development Lifecycle
 
+![Development, Testing and Release Engineering](../images/release-engineering.png)
+
+*Conceptual engineering lifecycle illustrating application development, automated testing, security verification, controlled releases, and production deployment. The diagram represents the engineering approach, including current practices and future operational objectives.*
+
 | Phase | Engineering Activities |
 |---|---|
 | 1. Requirements | Define business needs and technical requirements |
